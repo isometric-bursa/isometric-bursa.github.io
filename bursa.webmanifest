@@ -1,0 +1,16 @@
+{
+  "name": "Isometric Bursa",
+  "short_name": "Isometric Bursa",
+  "lang": "en",
+  "start_url": "/bursa",
+  "display": "standalone",
+  "theme_color": "#183c35",
+  "background_color": "#0e0f12",
+  "icons": [
+    {
+      "src": "/bursa-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
