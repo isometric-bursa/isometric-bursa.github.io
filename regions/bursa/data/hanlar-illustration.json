@@ -14,7 +14,7 @@
     "Koza Han",
     "Gazi Orhan Camii"
   ],
-  "file": "hanlar-illustration.c94988e3b97c.webp",
+  "file": "hanlar-illustration.3bf628bcbcda.webp",
   "sourceTiles": [
     "-2_-2",
     "-1_-2",
@@ -43,7 +43,7 @@
         "Koza Han",
         "Gazi Orhan Camii"
       ],
-      "file": "hanlar-illustration.c94988e3b97c.webp",
+      "file": "hanlar-illustration.3bf628bcbcda.webp",
       "sourceTiles": [
         "-2_-2",
         "-1_-2",
@@ -185,6 +185,142 @@
         "9_0"
       ],
       "area": "bursa-yildirim-guney"
+    },
+    {
+      "id": "panorama",
+      "x": 2930,
+      "y": -3370,
+      "width": 1500,
+      "height": 1350,
+      "feather": 140,
+      "detail": 1.32,
+      "anchors": [
+        "Panorama 1326"
+      ],
+      "file": "panorama-illustration.6a9ee1a44adb.webp",
+      "sourceTiles": [
+        "2_-4",
+        "3_-4",
+        "4_-4",
+        "2_-3",
+        "3_-3",
+        "4_-3",
+        "2_-2",
+        "3_-2",
+        "4_-2"
+      ],
+      "area": "bursa-historic"
+    },
+    {
+      "id": "yildirim-cami",
+      "x": 4980,
+      "y": -4430,
+      "width": 1500,
+      "height": 1370,
+      "feather": 140,
+      "detail": 1.35,
+      "anchors": [
+        "Yıldırım Camii",
+        "Yıldırım Beyazıt Türbesi"
+      ],
+      "file": "yildirim-cami-illustration.974a2e4b89b5.webp",
+      "sourceTiles": [
+        "4_-5",
+        "5_-5",
+        "6_-5",
+        "4_-4",
+        "5_-4",
+        "6_-4",
+        "4_-3",
+        "5_-3",
+        "6_-3"
+      ],
+      "area": "bursa-historic"
+    },
+    {
+      "id": "hunkar",
+      "x": 2130,
+      "y": 700,
+      "width": 1490,
+      "height": 1300,
+      "feather": 135,
+      "detail": 1.35,
+      "anchors": [
+        "Hünkâr Köşkü"
+      ],
+      "file": "hunkar-illustration.061b04aeef2e.webp",
+      "sourceTiles": [
+        "2_0",
+        "3_0",
+        "2_1",
+        "3_1"
+      ],
+      "area": "bursa-historic"
+    },
+    {
+      "id": "belediye",
+      "x": 410,
+      "y": -1620,
+      "width": 1300,
+      "height": 1210,
+      "feather": 140,
+      "detail": 1.32,
+      "anchors": [
+        "Tarihî Belediye Binası",
+        "Tayyare Kültür Merkezi"
+      ],
+      "file": "belediye-illustration.8906f69af2a3.webp",
+      "sourceTiles": [
+        "0_-2",
+        "1_-2",
+        "0_-1",
+        "1_-1"
+      ],
+      "area": "bursa-historic"
+    },
+    {
+      "id": "karagoz",
+      "x": -14680,
+      "y": -2810,
+      "width": 1410,
+      "height": 1240,
+      "feather": 140,
+      "detail": 1.32,
+      "anchors": [
+        "Karagöz Müzesi"
+      ],
+      "file": "karagoz-illustration.dbb3aad6c5c0.webp",
+      "sourceTiles": [
+        "-15_-3",
+        "-14_-3",
+        "-13_-3",
+        "-15_-2",
+        "-14_-2",
+        "-13_-2"
+      ],
+      "area": "bursa-dikkaldirim"
+    },
+    {
+      "id": "kestel",
+      "x": 43150,
+      "y": -22030,
+      "width": 1900,
+      "height": 1700,
+      "feather": 155,
+      "detail": 1.35,
+      "anchors": [
+        "Kestel Kalesi"
+      ],
+      "file": "kestel-illustration.87d66e429c05.webp",
+      "sourceTiles": [
+        "42_-22",
+        "43_-22",
+        "42_-21",
+        "43_-21",
+        "42_-20",
+        "43_-20"
+      ],
+      "area": "bursa-kestel"
     }
   ],
   "source": "heritage-preview",
