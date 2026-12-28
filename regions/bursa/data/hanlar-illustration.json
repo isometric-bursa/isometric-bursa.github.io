@@ -14,7 +14,7 @@
     "Koza Han",
     "Gazi Orhan Camii"
   ],
-  "file": "hanlar-illustration.1b0bf65830b8.webp",
+  "file": "hanlar-illustration.dd4c89ad7901.webp",
   "sourceTiles": [
     "-2_-2",
     "-1_-2",
@@ -43,7 +43,7 @@
         "Koza Han",
         "Gazi Orhan Camii"
       ],
-      "file": "hanlar-illustration.1b0bf65830b8.webp",
+      "file": "hanlar-illustration.dd4c89ad7901.webp",
       "sourceTiles": [
         "-2_-2",
         "-1_-2",
@@ -68,7 +68,7 @@
         "Tophane · Saat Kulesi",
         "Osman & Orhan Gazi Türbeleri"
       ],
-      "file": "tophane-illustration.92ed97d825f4.webp",
+      "file": "tophane-illustration.a3d359a1498b.webp",
       "sourceTiles": [
         "-3_-2",
         "-2_-2",
@@ -88,7 +88,7 @@
       "anchors": [
         "Irgandı Köprüsü"
       ],
-      "file": "irgandi-illustration.e8ff33a4d771.webp",
+      "file": "irgandi-illustration.d8d9901b303e.webp",
       "sourceTiles": [
         "2_-2",
         "3_-2",
@@ -109,7 +109,7 @@
         "Yeşil Cami",
         "Yeşil Türbe"
       ],
-      "file": "yesil-illustration.c663fe4d75fc.webp",
+      "file": "yesil-illustration.51885e889262.webp",
       "sourceTiles": [
         "3_-3",
         "4_-3",
@@ -134,7 +134,7 @@
       "anchors": [
         "Emir Sultan Camii"
       ],
-      "file": "emir-sultan-illustration.d566034348d3.webp",
+      "file": "emir-sultan-illustration.e11073c51590.webp",
       "sourceTiles": [
         "5_-3",
         "6_-3",
@@ -157,7 +157,7 @@
         "Muradiye Külliyesi",
         "Şehzade Mustafa Türbesi"
       ],
-      "file": "muradiye-illustration.4575165aa0ca.webp",
+      "file": "muradiye-illustration.74e8609366c5.webp",
       "sourceTiles": [
         "-7_-2",
         "-6_-2",
@@ -177,7 +177,7 @@
       "anchors": [
         "Teferrüç"
       ],
-      "file": "teleferik-illustration.e26523e5909a.webp",
+      "file": "teleferik-illustration.0d659c5090dd.webp",
       "sourceTiles": [
         "8_-1",
         "9_-1",
@@ -197,7 +197,7 @@
       "anchors": [
         "Panorama 1326"
       ],
-      "file": "panorama-illustration.6ba49b8dcaf6.webp",
+      "file": "panorama-illustration.325fe28ec25c.webp",
       "sourceTiles": [
         "2_-4",
         "3_-4",
@@ -223,7 +223,7 @@
         "Yıldırım Camii",
         "Yıldırım Beyazıt Türbesi"
       ],
-      "file": "yildirim-cami-illustration.018780c2c96b.webp",
+      "file": "yildirim-cami-illustration.17106cc167d9.webp",
       "sourceTiles": [
         "4_-5",
         "5_-5",
@@ -248,7 +248,7 @@
       "anchors": [
         "Hünkâr Köşkü"
       ],
-      "file": "hunkar-illustration.53b65b4ff33c.webp",
+      "file": "hunkar-illustration.13a974e438cd.webp",
       "sourceTiles": [
         "2_0",
         "3_0",
@@ -269,7 +269,7 @@
         "Tarihî Belediye Binası",
         "Tayyare Kültür Merkezi"
       ],
-      "file": "belediye-illustration.5f63a75d202a.webp",
+      "file": "belediye-illustration.6340062bae8c.webp",
       "sourceTiles": [
         "0_-2",
         "1_-2",
@@ -289,7 +289,7 @@
       "anchors": [
         "Karagöz Müzesi"
       ],
-      "file": "karagoz-illustration.3e45ab55c248.webp",
+      "file": "karagoz-illustration.6804ca85fc66.webp",
       "sourceTiles": [
         "-15_-3",
         "-14_-3",
@@ -311,7 +311,7 @@
       "anchors": [
         "Kestel Kalesi"
       ],
-      "file": "kestel-illustration.2fd8200cc781.webp",
+      "file": "kestel-illustration.2f3e086666c0.webp",
       "sourceTiles": [
         "42_-22",
         "43_-22",
@@ -333,7 +333,7 @@
       "anchors": [
         "Timsah Arena"
       ],
-      "file": "timsah-illustration.a303900448a3.webp",
+      "file": "timsah-illustration.7990c206b24e.webp",
       "sourceTiles": [
         "-22_-4",
         "-21_-4",
@@ -360,7 +360,7 @@
         "Bursa Göç Tarihi Müzesi",
         "Merinos Tekstil Sanayi Müzesi"
       ],
-      "file": "merinos-illustration.6dc26b1bd013.webp",
+      "file": "merinos-illustration.d95868df4fdf.webp",
       "sourceTiles": [
         "-8_-5",
         "-7_-5",
@@ -382,7 +382,7 @@
       "anchors": [
         "Hüdavendigar Camii"
       ],
-      "file": "cekirge-illustration.54da5ba736bb.webp",
+      "file": "cekirge-illustration.e9283923fd13.webp",
       "sourceTiles": [
         "-17_-3",
         "-16_-3",
@@ -400,12 +400,12 @@
       "width": 1720,
       "height": 1550,
       "feather": 135,
-      "detail": 1.38,
+      "detail": 1.32,
       "anchors": [
         "Atatürk Müzesi",
         "Bursa Arkeoloji Müzesi"
       ],
-      "file": "ataturk-illustration.257a48801a06.webp",
+      "file": "ataturk-illustration.d4aefbf04a1d.webp",
       "sourceTiles": [
         "-10_-3",
         "-9_-3",
@@ -431,7 +431,7 @@
         "Bursa Kent Müzesi",
         "Heykel"
       ],
-      "file": "heykel-illustration.707519ff3582.webp",
+      "file": "heykel-illustration.5cceaf3da9e1.webp",
       "sourceTiles": [
         "1_-2",
         "2_-2",
@@ -452,7 +452,7 @@
         "Cumalıkızık",
         "Cumalıkızık Köy Müzesi"
       ],
-      "file": "cumalikizik-illustration.b26cf08168bf.webp",
+      "file": "cumalikizik-illustration.1722d85dc10e.webp",
       "sourceTiles": [
         "34_-11",
         "35_-11",
@@ -475,7 +475,7 @@
         "Zafer Plaza",
         "Şehreküstü Meydanı"
       ],
-      "file": "zafer-illustration.1de191e27050.webp",
+      "file": "zafer-illustration.bc0bb9c901ea.webp",
       "sourceTiles": [
         "-3_-3",
         "-2_-3",
@@ -500,7 +500,7 @@
       "anchors": [
         "Bursa Şehir Hastanesi"
       ],
-      "file": "sehir-hastanesi-illustration.e3cdf713582b.webp",
+      "file": "sehir-hastanesi-illustration.c82e46dea0b2.webp",
       "sourceTiles": [
         "-63_-10",
         "-62_-10",
@@ -525,7 +525,7 @@
       "anchors": [
         "Soğanlı Botanik Parkı"
       ],
-      "file": "botanik-illustration.c6956e37cd9a.webp",
+      "file": "botanik-illustration.736e8c739051.webp",
       "sourceTiles": [
         "-15_-9",
         "-14_-9",
@@ -547,7 +547,7 @@
       "anchors": [
         "Bursa Şehirlerarası Otobüs Terminali"
       ],
-      "file": "terminal-illustration.00e1a52cbacb.webp",
+      "file": "terminal-illustration.2bf0132778fe.webp",
       "sourceTiles": [
         "-19_-23",
         "-18_-23",
@@ -569,7 +569,7 @@
       "anchors": [
         "Uludağ Üniversitesi · Görükle Kampüsü"
       ],
-      "file": "uludag-uni-illustration.55b1101d0d37.webp",
+      "file": "uludag-uni-illustration.cc5a29ca1464.webp",
       "sourceTiles": [
         "-68_7",
         "-67_7",
@@ -597,7 +597,7 @@
       "anchors": [
         "Tofaş Anadolu Arabaları Müzesi"
       ],
-      "file": "tofas-muze-illustration.340065f31432.webp",
+      "file": "tofas-muze-illustration.75b0f39ff74d.webp",
       "sourceTiles": [
         "3_-1",
         "4_-1",
@@ -617,7 +617,7 @@
       "anchors": [
         "Osmangazi Belediyesi"
       ],
-      "file": "osmangazi-belediyesi-illustration.e3fddc50bda0.webp",
+      "file": "osmangazi-belediyesi-illustration.2f425dbb8a96.webp",
       "sourceTiles": [
         "-5_-5",
         "-4_-5",
@@ -639,7 +639,7 @@
       "anchors": [
         "Bursa Hayvanat Bahçesi"
       ],
-      "file": "hayvanat-bahcesi-illustration.69077c0a6a35.webp",
+      "file": "hayvanat-bahcesi-illustration.d1d7393531a8.webp",
       "sourceTiles": [
         "-12_-10",
         "-11_-10",
@@ -664,7 +664,7 @@
       "anchors": [
         "Nilüfer · FSM"
       ],
-      "file": "fsm-illustration.84ed6045c852.webp",
+      "file": "fsm-illustration.49fdbd74e73a.webp",
       "sourceTiles": [
         "-32_-2",
         "-31_-2",
@@ -689,7 +689,7 @@
       "anchors": [
         "Korupark"
       ],
-      "file": "korupark-illustration.82346420ee12.webp",
+      "file": "korupark-illustration.aeb9a5026a89.webp",
       "sourceTiles": [
         "-45_-10",
         "-44_-10",
@@ -714,7 +714,7 @@
       "anchors": [
         "Balat"
       ],
-      "file": "balat-illustration.d094a2d7c63e.webp",
+      "file": "balat-illustration.0d099966fe05.webp",
       "sourceTiles": [
         "-54_-11",
         "-53_-11",
@@ -739,7 +739,7 @@
       "anchors": [
         "Bademli"
       ],
-      "file": "bademli-illustration.5cd19c66f89b.webp",
+      "file": "bademli-illustration.534e62960846.webp",
       "sourceTiles": [
         "-65_-19",
         "-64_-19",
@@ -764,7 +764,7 @@
       "anchors": [
         "Görükle"
       ],
-      "file": "gorukle-merkez-illustration.d5738917c3a2.webp",
+      "file": "gorukle-merkez-illustration.4e2db175a149.webp",
       "sourceTiles": [
         "-77_7",
         "-76_7",
@@ -789,7 +789,7 @@
       "anchors": [
         "Gürsu"
       ],
-      "file": "gursu-illustration.bdcd4cca7411.webp",
+      "file": "gursu-illustration.3a2cc1ca7ed2.webp",
       "sourceTiles": [
         "34_-19",
         "35_-19",
@@ -814,7 +814,7 @@
       "anchors": [
         "Bursa Yunuseli Hava Kampüsü"
       ],
-      "file": "yunuseli-hava-illustration.b9705cc3a748.webp",
+      "file": "yunuseli-hava-illustration.2b8696e6c0a6.webp",
       "sourceTiles": [
         "-27_-9",
         "-26_-9",
@@ -827,9 +827,206 @@
         "-25_-7"
       ],
       "area": "bursa-terminal"
+    },
+    {
+      "id": "tofas-fabrika",
+      "x": -15374,
+      "y": -23578,
+      "width": 2200,
+      "height": 1750,
+      "feather": 155,
+      "detail": 1.34,
+      "anchors": [
+        "TOFAŞ"
+      ],
+      "file": "tofas-fabrika-illustration.0dccee2fdda4.webp",
+      "sourceTiles": [
+        "-16_-24",
+        "-15_-24",
+        "-14_-24",
+        "-13_-24",
+        "-16_-23",
+        "-15_-23",
+        "-14_-23",
+        "-13_-23",
+        "-16_-22",
+        "-15_-22",
+        "-14_-22",
+        "-13_-22"
+      ],
+      "area": "bursa-demirtas"
+    },
+    {
+      "id": "kulturpark",
+      "x": -8181,
+      "y": -2422,
+      "width": 2000,
+      "height": 1650,
+      "feather": 140,
+      "detail": 1.32,
+      "anchors": [
+        "Kültürpark"
+      ],
+      "file": "kulturpark-illustration.a798545d43d5.webp",
+      "sourceTiles": [
+        "-8_-3",
+        "-7_-3",
+        "-8_-2",
+        "-7_-2",
+        "-8_-1",
+        "-7_-1"
+      ],
+      "area": "bursa-historic"
+    },
+    {
+      "id": "buyuksehir",
+      "x": 1939,
+      "y": -5428,
+      "width": 1650,
+      "height": 1450,
+      "feather": 140,
+      "detail": 1.32,
+      "anchors": [
+        "Bursa Büyükşehir Belediyesi"
+      ],
+      "file": "buyuksehir-illustration.e554fca389c8.webp",
+      "sourceTiles": [
+        "1_-6",
+        "2_-6",
+        "3_-6",
+        "1_-5",
+        "2_-5",
+        "3_-5",
+        "1_-4",
+        "2_-4",
+        "3_-4"
+      ],
+      "area": "bursa-historic"
+    },
+    {
+      "id": "ozluce",
+      "x": -53381,
+      "y": 3444,
+      "width": 2050,
+      "height": 1700,
+      "feather": 150,
+      "detail": 1.34,
+      "anchors": [
+        "Özlüce"
+      ],
+      "file": "ozluce-illustration.dca100c7574e.webp",
+      "sourceTiles": [
+        "-53_3",
+        "-52_3",
+        "-51_3",
+        "-53_4",
+        "-52_4",
+        "-51_4",
+        "-53_5",
+        "-52_5",
+        "-51_5"
+      ],
+      "area": "bursa-nilufer-west"
+    },
+    {
+      "id": "kayapa",
+      "x": -67071,
+      "y": 24490,
+      "width": 2050,
+      "height": 1700,
+      "feather": 150,
+      "detail": 1.34,
+      "anchors": [
+        "Kayapa"
+      ],
+      "file": "kayapa-illustration.9b53eebf8eed.webp",
+      "sourceTiles": [
+        "-66_23",
+        "-65_23",
+        "-64_23",
+        "-66_24",
+        "-65_24",
+        "-64_24",
+        "-66_25",
+        "-65_25",
+        "-64_25"
+      ],
+      "area": "bursa-kayapa"
+    },
+    {
+      "id": "cali",
+      "x": -42162,
+      "y": 16939,
+      "width": 2050,
+      "height": 1700,
+      "feather": 150,
+      "detail": 1.34,
+      "anchors": [
+        "Çalı"
+      ],
+      "file": "cali-illustration.7a1fbaf58590.webp",
+      "sourceTiles": [
+        "-42_16",
+        "-41_16",
+        "-40_16",
+        "-42_17",
+        "-41_17",
+        "-40_17",
+        "-42_18",
+        "-41_18",
+        "-40_18"
+      ],
+      "area": "bursa-cali"
+    },
+    {
+      "id": "ovaakca",
+      "x": -23462,
+      "y": -33679,
+      "width": 2050,
+      "height": 1700,
+      "feather": 150,
+      "detail": 1.34,
+      "anchors": [
+        "Ovaakça"
+      ],
+      "file": "ovaakca-illustration.fd9d0a255511.webp",
+      "sourceTiles": [
+        "-23_-33",
+        "-22_-33",
+        "-21_-33",
+        "-23_-32",
+        "-22_-32",
+        "-21_-32"
+      ],
+      "area": "bursa-ovaakca"
+    },
+    {
+      "id": "kaplikaya",
+      "x": 17523,
+      "y": -4166,
+      "width": 2050,
+      "height": 1700,
+      "feather": 150,
+      "detail": 1.34,
+      "anchors": [
+        "Kaplıkaya"
+      ],
+      "file": "kaplikaya-illustration.8cefc0f6b055.webp",
+      "sourceTiles": [
+        "17_-5",
+        "18_-5",
+        "19_-5",
+        "17_-4",
+        "18_-4",
+        "19_-4",
+        "17_-3",
+        "18_-3",
+        "19_-3"
+      ],
+      "area": "bursa-yildirim-guney"
     }
   ],
-  "source": "heritage-preview",
+  "source": "center-render",
   "camera": {
     "region": "bursa",
     "origin": {
@@ -844,16 +1041,16 @@
   },
   "quiz": {
     "kubbeler": "bursa-clue-kubbeler.3a4fb2af56ed.webp",
-    "avlu": "bursa-clue-avlu.a6573d400163.webp",
-    "kule": "bursa-clue-kule.0853d441c4cb.webp",
-    "kopru": "bursa-clue-kopru.0476a19bb745.webp",
-    "turbe": "bursa-clue-turbe.a5e3822fed71.webp",
+    "avlu": "bursa-clue-avlu.5fc77aa15601.webp",
+    "kule": "bursa-clue-kule.582fc6a573ca.webp",
+    "kopru": "bursa-clue-kopru.7c72cd23d6cc.webp",
+    "turbe": "bursa-clue-turbe.d14bb9054517.webp",
     "timsah": "bursa-clue-timsah.525a32f242b9.webp",
-    "panorama": "bursa-clue-panorama.77c77460cc63.webp",
-    "muradiye": "bursa-clue-muradiye.df96b526dc2a.webp",
-    "kosk": "bursa-clue-kosk.6a7c6d59f163.webp",
-    "teleferik": "bursa-clue-teleferik.f621b4300f6d.webp",
-    "cumalikizik": "bursa-clue-cumalikizik.7daa553321d6.webp",
+    "panorama": "bursa-clue-panorama.eee2e2ebdc91.webp",
+    "muradiye": "bursa-clue-muradiye.6ac8b7f47a7f.webp",
+    "kosk": "bursa-clue-kosk.ddae3f062003.webp",
+    "teleferik": "bursa-clue-teleferik.7f84233ee467.webp",
+    "cumalikizik": "bursa-clue-cumalikizik.3633443aea4e.webp",
     "zafer": "bursa-clue-zafer.cb2340944acf.webp"
   }
 }
