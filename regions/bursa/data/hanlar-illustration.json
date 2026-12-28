@@ -14,7 +14,7 @@
     "Koza Han",
     "Gazi Orhan Camii"
   ],
-  "file": "hanlar-illustration.dd4c89ad7901.webp",
+  "file": "hanlar-illustration.9d647c942815.webp",
   "sourceTiles": [
     "-2_-2",
     "-1_-2",
@@ -43,7 +43,7 @@
         "Koza Han",
         "Gazi Orhan Camii"
       ],
-      "file": "hanlar-illustration.dd4c89ad7901.webp",
+      "file": "hanlar-illustration.9d647c942815.webp",
       "sourceTiles": [
         "-2_-2",
         "-1_-2",
@@ -68,7 +68,7 @@
         "Tophane · Saat Kulesi",
         "Osman & Orhan Gazi Türbeleri"
       ],
-      "file": "tophane-illustration.a3d359a1498b.webp",
+      "file": "tophane-illustration.8325c61bd9b7.webp",
       "sourceTiles": [
         "-3_-2",
         "-2_-2",
@@ -269,7 +269,7 @@
         "Tarihî Belediye Binası",
         "Tayyare Kültür Merkezi"
       ],
-      "file": "belediye-illustration.6340062bae8c.webp",
+      "file": "belediye-illustration.6d33cc20c03d.webp",
       "sourceTiles": [
         "0_-2",
         "1_-2",
@@ -475,7 +475,7 @@
         "Zafer Plaza",
         "Şehreküstü Meydanı"
       ],
-      "file": "zafer-illustration.bc0bb9c901ea.webp",
+      "file": "zafer-illustration.b655f5e28f8d.webp",
       "sourceTiles": [
         "-3_-3",
         "-2_-3",
@@ -617,7 +617,7 @@
       "anchors": [
         "Osmangazi Belediyesi"
       ],
-      "file": "osmangazi-belediyesi-illustration.2f425dbb8a96.webp",
+      "file": "osmangazi-belediyesi-illustration.8aa37f566791.webp",
       "sourceTiles": [
         "-5_-5",
         "-4_-5",
@@ -1040,17 +1040,17 @@
     "tile": 1024
   },
   "quiz": {
-    "kubbeler": "bursa-clue-kubbeler.3a4fb2af56ed.webp",
-    "avlu": "bursa-clue-avlu.5fc77aa15601.webp",
-    "kule": "bursa-clue-kule.582fc6a573ca.webp",
+    "kubbeler": "bursa-clue-kubbeler.eb7405b29ad5.webp",
+    "avlu": "bursa-clue-avlu.8aa5de4d28e8.webp",
+    "kule": "bursa-clue-kule.ca740188b1eb.webp",
     "kopru": "bursa-clue-kopru.7c72cd23d6cc.webp",
     "turbe": "bursa-clue-turbe.d14bb9054517.webp",
     "timsah": "bursa-clue-timsah.1c5567055d04.webp",
-    "panorama": "bursa-clue-panorama.eee2e2ebdc91.webp",
+    "panorama": "bursa-clue-panorama.260c774a2675.webp",
     "muradiye": "bursa-clue-muradiye.6ac8b7f47a7f.webp",
     "kosk": "bursa-clue-kosk.ddae3f062003.webp",
     "teleferik": "bursa-clue-teleferik.fd537756e696.webp",
     "cumalikizik": "bursa-clue-cumalikizik.3633443aea4e.webp",
-    "zafer": "bursa-clue-zafer.cb2340944acf.webp"
+    "zafer": "bursa-clue-zafer.922692e18fad.webp"
   }
 }
